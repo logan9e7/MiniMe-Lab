@@ -4,7 +4,7 @@
 const frontend=(process.env.FRONTEND_URL||"https://minime-lab-web.onrender.com").replace(/\/$/,"");
 const api=(process.env.API_URL||"https://minime-lab-api.onrender.com").replace(/\/$/,"");
 const checks=[
- {name:"Homepage",url:frontend+"/",expect:["MiniMe","How do families begin?","Virtual adoption journey"]},
+ {name:"Homepage",url:frontend+"/",expect:["MiniMe","Big questions.","Tiny beginnings.","Explore the fun labs"]},
  {name:"Privacy policy",url:frontend+"/privacy",expect:["Privacy and data"]},
  {name:"Editorial policy",url:frontend+"/editorial",expect:["science and learning principles"]},
  {name:"API health",url:api+"/health",json:"status",value:"ok"},

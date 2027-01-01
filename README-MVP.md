@@ -1,3 +1,5 @@
+> **Historical MVP snapshot (October 2026).** This file is retained for its original setup notes and is not the current source of truth. See [README.md](README.md) for the current web-first product, module map, architecture and privacy boundaries. In particular, the web diary and pregnancy tracker now persist data in unencrypted browser-local storage, while the separate Android app has its own offline-first storage and optional Supabase synchronization. Do not rely on the older statements below about there being no sensitive personal-data persistence.
+
 # MiniMe Lab MVP
 Next.js + TypeScript frontend in `frontend/`, Python FastAPI in `backend/`.
 ## Run

@@ -1,5 +1,5 @@
 # MiniMe Lab — Playful Biology v1.0 (locked)
-Audience: **women first**, welcoming to other adults; men's sexual health remains accessible in Health. Age scope: 18+.
+Audience: **broad and inclusive**, welcoming to everyone interested in biology and reproductive health. General educational content should use age-appropriate explanations. Personal reproductive-health tracking and sensitive-data features remain adult-oriented (18+) until child-safety, consent, privacy and legal requirements are reviewed.
 
 ## Brand
 Promise: "Your body, your curiosity." Tone: curious, supportive, precise, nonjudgmental. Avoid pink stereotypes, infantilizing language, pregnancy promises and diagnostic claims. Use rounded organic shapes and biology-inspired dots/petals, never anatomical illustrations as decoration in sensitive diary contexts.
